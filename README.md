@@ -16,6 +16,8 @@ You also get a pilot suit that unfolds from a backpack, flies on its own thruste
 somewhere silly.
 
 > **Version 0.1, beta.** Expect rough edges, and back up any world you care about.
+>
+> **Coming in 0.2, The Beacon Routes:** jump to another planet with your ship, land in a city built inside a canyon, trade, take jobs, and look out for pirates.
 
 ## What makes it different
 
@@ -153,6 +155,9 @@ again, chests and cables included. You can also build on it, or take it apart, w
 whether weapons break blocks.
 
 **The game crashes while drawing the world.** In Video Settings, set Chunk Builder to anything but *Fully Blocking*: Valkyrien Skies 2.4.11 does not get along with it.
+
+**Does it work with shader packs?** Yes, through Oculus. BSL and Complementary Reimagined look right everywhere, and our blocks carry their own metal and relief maps:
+turn on *Advanced Materials* in BSL, or *RP Support: labPBR* in Complementary. Photon is fine below the atmosphere, but in space it paints its own blue sky.
 
 **Fabric? Other versions?** Not now.
 

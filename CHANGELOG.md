@@ -2,6 +2,13 @@
 
 All notable changes to Skafander. Dates are year-month-day.
 
+## [0.1.1] - 2026-12-29
+
+### Fixed
+- Cannons and missiles did nothing above 320 blocks: every shot went out as soon as it left the barrel. Now they hit ships and creatures in space too.
+- With shader packs, flames, trails, plasma and the launch hologram could turn black or break into triangles, and the moon and planets were green.
+  They now look right with BSL, Complementary and Photon. In space use BSL or Complementary: Photon paints its own blue sky at any height.
+
 ## [0.1.0] - 2026-12-29
 
 The first version: build a ship, wire it, fly it from the inside, take it to space.
