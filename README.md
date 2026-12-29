@@ -7,6 +7,10 @@ Minecraft Java 1.20.1 · Forge · <a href="#in-italiano">in italiano</a></p>
 
 <p align="center"><a href="../../releases/latest"><b>Download the latest version</b></a></p>
 
+https://github.com/user-attachments/assets/695dbe55-3980-4990-bb9f-21f35bcf589a
+
+<p align="center"><sub>One minute, filmed in the game; colour and glow were added in the edit. <a href="https://github.com/ilfigh3tto/Skafander/releases/download/v0.1.1/skafander-trailer.mp4">Full HD</a>, 44 MB.</sub></p>
+
 ---
 
 Skafander turns whatever you build into a ship with real physics. Not a boat with a skin: every block has a mass, every engine pushes from
