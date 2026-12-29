@@ -1,0 +1,38 @@
+name: CurseForge
+
+# Every release published here goes to CurseForge too: same file, notes from the changelog.
+# It needs the secret CURSEFORGE_TOKEN and the variable CURSEFORGE_PROJECT_ID. Until both exist it does nothing.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release, for example v0.1.1"
+        required: true
+      upload:
+        description: "Upload the file. Leave off to only check the settings"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: curseforge
+  cancel-in-progress: false
+
+jobs:
+  curseforge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Send the release to CurseForge
+        env:
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+          GITHUB_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+          MODE: ${{ github.event_name == 'workflow_dispatch' && !inputs.upload && '--check' || '' }}
+        run: python3 .github/curseforge.py "$TAG" $MODE
