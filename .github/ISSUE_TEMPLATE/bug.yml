@@ -1,0 +1,55 @@
+name: Something broke / Qualcosa non va
+description: A crash, a ship that misbehaves, a block that does not do its job
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or Italian, both are fine. Va bene anche in italiano.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: The steps to make it happen again are worth more than anything else.
+      placeholder: |
+        1. Built a ship with...
+        2. Clicked the core...
+        3. Instead of taking off, it...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Skafander version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: loaders
+    attributes:
+      label: Forge and Valkyrien Skies versions
+      placeholder: Forge 47.4.0, Valkyrien Skies 2.4.11
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Single player
+        - Server
+        - World opened to LAN
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Drag `logs/latest.log` here, and the file in `crash-reports` if the game crashed.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, other mods installed
+      description: A picture of the ship helps a lot when the problem is a ship.
