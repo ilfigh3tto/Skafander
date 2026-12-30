@@ -143,7 +143,8 @@ def main():
         "changelogType": "markdown",
         "displayName": f"Skafander {version}",
         "gameVersions": version_ids(found["minecraft"]),
-        "releaseType": "beta" if release["prerelease"] or version.startswith("0.") else "release",
+        # CurseForge shows a project in its app only once it has a file marked as a release
+        "releaseType": "beta" if release["prerelease"] else "release",
         "relations": {"projects": [{"slug": slug, "type": "requiredDependency"} for slug in REQUIRED]},
     }
     if options.check:
