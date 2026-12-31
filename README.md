@@ -7,9 +7,9 @@ Minecraft Java 1.20.1 · Forge · <a href="#in-italiano">in italiano</a></p>
 
 <p align="center"><a href="../../releases/latest"><b>Download the latest version</b></a></p>
 
-https://github.com/user-attachments/assets/695dbe55-3980-4990-bb9f-21f35bcf589a
+https://github.com/user-attachments/assets/6907b4aa-0e7d-45a9-9ef9-557926bfe9ba
 
-<p align="center"><sub>One minute, filmed in the game; colour and glow were added in the edit. <a href="https://github.com/ilfigh3tto/Skafander/releases/download/v0.1.1/skafander-trailer.mp4">Full HD</a>, 44 MB.</sub></p>
+<p align="center"><sub>«Stolen Wings», filmed in the game: the letters are really there, in the street. <a href="https://github.com/ilfigh3tto/Skafander/releases/download/v0.3.0/skafander-stolen-wings.mp4">Full HD, 60 frames a second</a>. The <a href="https://github.com/ilfigh3tto/Skafander/releases/download/v0.1.1/skafander-trailer.mp4">first trailer</a> is still here too.</sub></p>
 
 ---
 
@@ -19,13 +19,18 @@ where you mounted it, and if you hang two thrusters on the left wing only, you w
 You also get a pilot suit that unfolds from a backpack, flies on its own thrusters and can call the ship over when you have parked it
 somewhere silly.
 
-> **Version 0.2, beta: The Beacon Routes.** Expect rough edges, and back up any world you care about. Worlds started with 0.1 keep going, and find the new places waiting.
+> **Version 0.3, beta: Stolen Wings.** A new world starts with a ship: follow the column of light, sit down, hold `Space`. Expect rough edges, and back up any world you care about. Worlds
+> started with an earlier version keep going, and find the new places waiting.
 
 ## What makes it different
 
+- **You can be flying in a minute.** Buy a finished ship, steal one, or take the one a new world leaves you. Building your own is there whenever you feel like it.
 - **You wire it yourself.** Click the seat with the Link Tool, click an engine: a cable appears and the engine works out which key it should
   answer to from the way it points. Sneak and click the seat to link everything at once.
 - **It flies like it weighs.** A light ship turns on a coin, rolls, loops and flies upside down. A heavy one with a single gyroscope politely refuses.
+- **Wings that move.** Small ships open them to turn and shut them to run, lift the canopy, lower the ramp.
+- **Close the door behind you.** In space you breathe inside a sealed ship, and only there. Lose a block and the air rushes out, with everything that isn't tied down. Put any block in the hole.
+- **A ship with a mind of her own.** Tell her from your wrist: she follows you, she defends you, and if you are badly hurt she lowers the ramp next to you and flies you out.
 - **There is an up.** Keep climbing: the sky turns black, the stars come out and your feet leave the floor. The planet below is your own world, with its
   real seas and coasts. No loading screen.
 - **Get up and walk.** Set the autopilot, leave the seat and look out of the window: the floor stays under your feet while the ship turns.
@@ -40,6 +45,14 @@ somewhere silly.
 | ![Cables](images/06_cavi.jpg) Cables show which key moves what | ![Scan](images/07_ologramma.jpg) One click shows what will take off |
 | ![Cannons](images/08_cannoni.jpg) Plasma cannons at night | ![Suit](images/09_tuta.jpg) The suit closes plate by plate |
 
+## New in 0.3
+
+| | |
+|---|---|
+| ![The Granpavese](images/17_granpavese.jpg) The **Granpavese**, a carrier in orbit: fly in through one shield and out through the other | ![Printing a ship](images/18_stampante.jpg) Pick a ship, pick a colour, and watch it being printed |
+| ![The patrol](images/19_pattuglia.jpg) Steal one, and a patrol comes after you with a tractor beam | ![The gorge](images/20_gola.jpg) Shuttles, taxis and drones in the gorge of Cardo. You can ride them |
+| ![The rift](images/21_frattura.jpg) Hold the course for five seconds, and space cracks open | ![The wrist](images/22_polso.jpg) A computer on your wrist, and your ship on the radio |
+
 ## Where it takes you
 
 Once upon a time every world had a Beacon, and ships jumped from one light to the next. Then somebody turned them off.
@@ -49,6 +62,8 @@ Once upon a time every world had a Beacon, and ships jumped from one light to th
 - **Brina.** Ice, caves that sing when you touch them, and an aurora you can fly through. Nobody remembers the way there: you will have to find it.
 - **The Cardo Run.** At night, for anyone who asks at pad 3. Three laps, thirteen rings, three rivals who press the same keys you do.
 - **Company.** Pirates in real ships who chase, dodge and give up, and whose holds are full. A Consortium that would like you to pay a toll.
+- **A sky with people in it.** Couriers that stop at the pads and say hello, gangs that count before they shoot, and a shuttle line through the gorge.
+- **Your own way.** The story, just the jobs, or neither: they ask you once, and you can change your mind.
 - **A light to turn back on.** Seven chapters, told by the people you meet. A Beacon you relight stays lit, and jumps through its world cost half.
 
 | | |
@@ -60,13 +75,18 @@ Once upon a time every world had a Beacon, and ships jumped from one light to th
 **Getting there.** Add a **Navigation Console** and a **Plasma Tank** to your ship, fill the tank with plasma cells or at a pump, climb above 1,500 blocks, press `M`, pick a world. The ship arrives with
 everyone and everything aboard, docked ships included. Flying around stays free: plasma is only for jumping.
 
-## Five steps to your first flight
+## Your first flight
+
+**In a new world, a ship is waiting for you.** Follow the column of light, open the door, sit down and hold `Space`: it lifts off with everything already connected. Hold `C` to put it down again.
+In Cardo you can buy eight more, or help yourself to one that is parked.
+
+**To build your own**, five steps:
 
 1. **Build.** Any blocks you like, plus a **Ship Core**, a **Pilot Seat**, a few **Thrusters**, an **Antigravity Core** and a **Gyroscope**.
 2. **Wire.** Hold the **Link Tool**, sneak and click the seat. Done: the cables show which key moves what.
 3. **Check.** Click the Ship Core. The outline is your ship. If a floor or a scaffold lights up too, separate it first.
 4. **Launch.** Click the core again. It lifts a little and waits.
-5. **Fly.** Right-click the seat. `W` to go, `Space` to climb.
+5. **Fly.** Right-click the seat. `Space` to climb, `W` to go, and the ship follows your crosshair. Look straight up and it flies straight up.
 
 Not sure about a block? Hold `W` over it in your inventory. All the lessons are also in the **Pilot's Manual**, which you get when you first join. Lost it?
 A book and an iron ingot make another.
@@ -77,40 +97,45 @@ A book and an iron ingot make another.
 
 | Command | |
 |---|---|
-| `/skafander demo` | builds a finished ship in front of you: add `vespa`, `balena`, `mulo` or `rondine` to choose which |
+| `/skafander demo` | builds a finished ship in front of you. Add a name to choose which: `rondine`, `vespa`, `balena`, `mulo`, `libellula`, `manta`, `aguglia`, `dardo`, `petardo`, `scheggia`, `paguro`, `segugio` |
 | `/skafander prova vespa` | the same, already in the air |
 | `/skafander kit` | hands you the blocks to build your own |
 | `/skafander salto ruggine` | from the pilot's seat, jumps at once: `ruggine`, `brina` or `casa` |
 | `/skafander sosta` | takes you to Zero Stop |
+| `/skafander portanavi` | takes you aboard the Granpavese |
 
-| Ship | |
-|---|---|
-| **Rondine** | two-seat shuttle, with wing engines that swivel |
-| **Vespa** | single-seat fighter, a plasma cannon on each wing |
-| **Balena** | mothership: panoramic bridge, bunks, engine room, and a hangar for the Rondine |
-| **Mulo** | cargo tug with two moving arms |
+![Seventeen ships, one by one](images/23_diciassette_navi.jpg)
+
+Twelve of these answer to `/skafander demo`, and nine are for sale in Cardo. The others belong to people you will meet up there.
 
 ## Controls
 
 | In the pilot's seat | |
 |---|---|
-| `W` `S` | forward, brake |
-| `A` `D` | turn |
-| `Space` `C` | up, down |
-| `Q` `E` | tilt |
-| `W` with `Left Ctrl` | boost, four seconds at a time |
+| Mouse | where you want to go: the ship turns to follow, in every direction |
+| `W` `S` | forward, brake (then slowly backwards) |
+| `A` `D` | sideways |
+| `Space` `C` | up, down. Held on the ground, `Space` takes off; held near the ground, `C` lands |
+| `F` | wings: open, shut |
+| `O` | canopy, doors and ramp |
+| `I` | the master switch: lights, screens, engines. In flight too, so mind the ground |
+| `Q` `E` | roll |
+| `Left Alt` held | look around while the ship keeps its course |
+| `F5`, then the wheel | fly from outside, closer or farther |
+| `W` with `Left Ctrl` | boost, four seconds at a time. Held for three seconds in space, the run: aim at a planet and go there yourself |
 | `Q` `Q`, `E` `E` | barrel roll |
 | `W` `W` | loop |
 | `S` `S` | half loop, to fly back the way you came |
-| `G` | acrobatic mode: the mouse is the stick and nothing levels the ship for you |
+| `G` | acrobatic mode: the ship stays the way you put it, even upside down |
 | `P` | autopilot: holds course, altitude and speed. With a compass in your hand, it goes where the needle points |
-| `R` | steer by looking |
+| `R` | keys only: `A` and `D` turn the ship and the mouse just looks around. Press it again to go back |
 | Left click | first trigger: cannons |
 | Right click | second trigger: missiles. Hold to lock on, tap to fire straight |
 | `1` to `6` | dashboard buttons |
 | Arrow keys | rotary joints |
 | `X` | dock, undock |
 | `M` | route chart |
+| `N` | radio: next station, and off after the last one |
 | `K` | show the list of keys |
 | `Shift` | stand up |
 
@@ -118,7 +143,11 @@ A book and an iron ingot make another.
 |---|---|
 | `H` | put the suit on, or fold it away |
 | `V` | visor |
-| `B` | call the ship, wherever you left it in this dimension, or tell it to stop |
+| `B` | wrist computer. `Ctrl` with the mouse wheel to scroll, `Ctrl` and click the wheel to choose: call one of your ships by name, open its doors, make it honk, or fly it from where you stand |
+| `B` held | call the ship you flew last, wherever you left it in this dimension |
+| `G` | throw the tether at the ship you are looking at, or let go |
+| `G` held | the reel takes you back to the ship |
+| `Ctrl` with the mouse wheel | with the tether hooked: longer, shorter |
 | `Space` twice | fly |
 
 Every key can be changed in Options, Controls.
@@ -214,11 +243,16 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 Skafander trasforma quello che costruisci in una nave con una fisica vera: ogni blocco ha la sua massa e ogni motore spinge da dove lo hai
 montato. In più c'è una tuta che si apre da uno zaino, vola con i suoi propulsori e sa chiamare la nave quando l'hai parcheggiata lontano.
 
-> **Versione 0.2, beta: Le Rotte dei Fari.** Qualche spigolo c'è ancora: fai una copia dei mondi a cui tieni. Quelli iniziati con la 0.1 vanno avanti, e trovano i posti nuovi ad aspettarli.
+> **Versione 0.3, beta: Ali Rubate.** Un mondo nuovo comincia con una nave: segui la colonna di luce, siediti, tieni premuto `Spazio`. Qualche spigolo c'è ancora: fai una copia dei mondi a cui
+> tieni. Quelli iniziati con una versione precedente vanno avanti, e trovano i posti nuovi ad aspettarli.
 
 **Che cosa ha di diverso**
+- **Voli dopo un minuto**: una nave pronta la compri, la rubi, o è quella che trovi in un mondo nuovo. Costruirtene una resta lì per quando ne hai voglia.
 - **La colleghi tu**: clic sul sedile, clic sul motore, e il motore capisce da come è orientato a quale tasto rispondere.
 - **Vola secondo il suo peso**: una nave leggera fa avvitamenti, giri della morte e vola rovesciata; una pesante si rifiuta.
+- **Ali che si muovono**: le navi piccole le aprono per virare e le chiudono per correre, alzano il tettuccio, abbassano la rampa.
+- **Chiudi la porta**: nello spazio si respira solo dentro a una nave stagna. Se perde un blocco l'aria scappa e si porta via tutto quello che non è legato. Nel buco ci metti un blocco qualsiasi.
+- **La tua nave ha una testa sua**: dal polso le dici di seguirti o di difenderti, e se stai male cala la rampa accanto a te e ti porta via.
 - **C'è un sopra**: continua a salire e il cielo diventa nero, il peso svanisce e sotto resta il tuo mondo, con i suoi mari veri. Nessun caricamento.
 - **Ci cammini dentro**: metti il pilota automatico, alzati e guarda fuori mentre la nave vira.
 - **Le navi portano altre navi**: gli agganci tengono una nave piccola nell'hangar di una grande, e viaggiano insieme.
@@ -230,28 +264,36 @@ montato. In più c'è una tuta che si apre da uno zaino, vola con i suoi propuls
 - **Ruggine**: dune rosse, relitti da frugare, tempeste di polvere che vedi arrivare da lontano, e **Cardo**, una città appesa dentro a un canyon, con mercato, officine e lavoro per chi ha una nave.
 - **Brina**: ghiaccio, grotte che cantano quando le tocchi e un'aurora in cui si vola dentro. La strada per arrivarci non la ricorda nessuno: va ritrovata.
 - **Il Giro del Cardo**: di notte, per chi chiede alla piazzola 3. Tre giri, tredici anelli, tre avversari con gli stessi tuoi tasti.
+- **La Granpavese**: una portanavi in orbita sopra a Ruggine. L'hangar la attraversa, e i portoni sono scudi di luce: ci entri volando e dentro respiri.
+- **Un cielo con dentro qualcuno**: corrieri che si fermano alle piazzole e salutano, bande che contano prima di sparare, e la navetta di linea nella gola di Cardo, su cui si sale davvero.
+- **La tua strada**: la storia, solo gli incarichi, o niente. Te lo chiedono una volta, e puoi cambiare idea.
 - **Compagnia**: pirati su navi vere, che inseguono, schivano, si arrendono e hanno le stive piene. E un Consorzio che vorrebbe un pedaggio.
 - **Una luce da riaccendere**: sette capitoli, raccontati da chi incontri. Un Faro riacceso resta acceso, e i salti da e per il suo mondo costano la metà.
 
 **Per cambiare mondo** servono una console di rotta e un serbatoio di plasma, pieno, sulla nave. Si sale oltre quota 1500, si preme `M` e si sceglie. La nave arriva con tutto e tutti a bordo; volare
 resta gratis, il plasma serve solo per saltare.
 
-**Per cominciare**
+**Per cominciare**, in un mondo nuovo, segui la colonna di luce: c'è una nave che ti aspetta. Apri la porta, siediti e tieni premuto `Spazio`; per posarti tieni `C`. A Cardo ne compri altre otto, o ti
+servi da solo tra quelle parcheggiate.
+
+**Per costruirne una tua**
 1. **Costruisci** con i blocchi che vuoi, più un nucleo di bordo, un sedile di pilotaggio, qualche propulsore, un nucleo antigravità e un giroscopio.
 2. **Collega**: con il collegatore in mano, abbassati e fai clic sul sedile. I cavi mostrano quale tasto muove che cosa.
 3. **Controlla**: un clic sul nucleo di bordo e un'onda di luce disegna il contorno di ciò che decollerà.
 4. **Decolla**: un altro clic sul nucleo.
 5. **Vola**: clic destro sul sedile. `W` per andare, `Spazio` per salire.
 
-Hai fretta? Con i trucchi attivi, `/skafander demo` costruisce una nave già finita (`rondine`, `vespa`, `balena` o `mulo`), `/skafander prova vespa` la mette
-già in volo, `/skafander kit` ti dà i blocchi, `/skafander sosta` ti porta a Sosta Zero e, dal sedile, `/skafander salto ruggine` salta subito. Tutte le lezioni sono anche nel **manuale di bordo**, che ricevi al primo ingresso.
+Hai fretta? Con i trucchi attivi, `/skafander demo` costruisce una nave già finita (scegli tra dodici: `rondine`, `vespa`, `balena`, `mulo`, `libellula`, `manta`, `aguglia`, `dardo`, `petardo`, `scheggia`, `paguro`, `segugio`), `/skafander prova vespa` la mette
+già in volo, `/skafander kit` ti dà i blocchi, `/skafander sosta` ti porta a Sosta Zero, `/skafander portanavi` sulla Granpavese e, dal sedile, `/skafander salto ruggine` salta subito. Tutte le lezioni sono anche nel **manuale di bordo**, che ricevi al primo ingresso.
 
 Per rimetterla a terra: fermala dritta e bassa, due clic sul nucleo e torna a essere blocchi, casse e cavi compresi.
 
-**Ai comandi:** `W` `S` avanti e freno, `A` `D` virata, `Spazio` `C` su e giù, `Q` `E` inclinazione, `Ctrl sinistro` con `W` turbo, due tocchi di `Q`, `E`, `W` o `S` per le
-figure, `G` modo acrobatico, `P` pilota automatico (con una bussola in mano va dove punta l'ago), `R` guida con lo sguardo, clic sinistro cannoni, clic destro razzi,
-da `1` a `6` i pulsanti della plancia, frecce per i giunti, `X` aggancio, `M` carta delle rotte, `K` elenco dei tasti, `Maiusc` per alzarsi.
-**Con la tuta:** `H` la indossa o la ripiega, `V` visiera, `B` chiama la nave, dovunque sia nella stessa dimensione, `Spazio` due volte per volare.
+**Ai comandi:** la nave va dove punta il mirino, in tutte le direzioni: guarda dritto in su, premi `W` e sale come un razzo. `W` `S` avanti e freno (poi indietro piano), `A` `D` di lato, `Spazio` `C` su e giù
+(tenuti premuti vicino a terra, decollo e atterraggio), `Alt sinistro` tenuto per guardarti attorno mentre la nave tiene la rotta, `F5` da fuori (la rotella avvicina e allontana), `Q` `E` rollio, `F` ali, `O` porte e tettuccio, `I` interruttore generale, `Ctrl sinistro` con `W` turbo e,
+tenuto tre secondi nello spazio, corsa tra i pianeti, due tocchi di `Q`, `E`, `W` o `S` per le figure, `G` acrobazia (la nave resta come la metti, anche a testa in giù), `P` pilota automatico (con una bussola in
+mano va dove punta l'ago), `R` per guidare solo con i tasti, clic sinistro cannoni, clic destro razzi, da `1` a `6` i pulsanti della plancia, frecce per i giunti, `X` aggancio, `M` carta delle rotte, `N` radio
+(la stazione dopo, e dopo l'ultima si spegne), `K` elenco dei tasti, `Maiusc` per alzarsi.
+**Con la tuta:** `H` la indossa o la ripiega, `V` visiera, `B` apre il computer da polso (tenuto premuto, chiama l'ultima nave guidata), `G` lancia il cavo sulla nave che guardi, `Spazio` due volte per volare.
 
 **Nello spazio:** aria e peso sono pieni fino a quota 350 e finiscono a 650. A bordo si respira e si sta in piedi; fuori serve la tuta chiusa.
 
