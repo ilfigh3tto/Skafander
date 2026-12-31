@@ -2,6 +2,20 @@
 
 All notable changes to Skafander. Dates are year-month-day.
 
+## [0.3.1] - 2026-12-31
+
+A small patch: the game no longer closes on you at an open hatch.
+
+### Fixed
+- **The game could close while you stood right in the frame of an open hatch**, or exactly where a hull block was missing: walking into Zero Stop, for instance. It no longer does. We now check every door and every
+  hull block of every ship in the mod.
+- **Wings left behind in the sky.** When a passing ship went home with nobody around to see it, its wings and hatches could stay up there for good. Now the whole ship leaves.
+- A ship taken away twice in the same instant could close the world. It can't any more.
+
+### Lighter
+- The sign on your first ship used to glow, and the game drew it nine times over: on the PC we measured, an eighth of all the drawing. Now it is black ink on pale wood. Worlds you already have get the new one the next
+  time you walk up to the ship.
+
 ## [0.3.0] - 2026-12-31
 
 Stolen Wings: a ship of your own in the first minute, a sky full of people, and a crack in space to fall through.
