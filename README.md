@@ -5,7 +5,7 @@
 <p align="center"><b>Build a starship block by block, wire it to the pilot's seat, and fly it from the inside. To space, and then to other planets.</b><br>
 Minecraft Java 1.20.1 · Forge · <a href="#in-italiano">in italiano</a></p>
 
-<p align="center"><a href="../../releases/latest"><b>Download the latest version</b></a></p>
+<p align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/skafander"><b>Get it on CurseForge</b></a> &nbsp;·&nbsp; <a href="../../releases/latest"><b>Download the file</b></a></p>
 
 https://github.com/user-attachments/assets/6907b4aa-0e7d-45a9-9ef9-557926bfe9ba
 
