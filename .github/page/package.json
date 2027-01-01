@@ -1,0 +1,10 @@
+{
+  "name": "skafander-page",
+  "private": true,
+  "type": "module",
+  "description": "Keeps the CurseForge page of Skafander in step with this repository",
+  "dependencies": {
+    "@curseforge/authors-console-mcp": "0.1.5",
+    "@modelcontextprotocol/sdk": "1.32.2"
+  }
+}

@@ -1,0 +1,34 @@
+name: CurseForge page
+
+# The CurseForge page says what this repository says: summary, description and gallery are in .github/page.
+# It needs the same secret CURSEFORGE_TOKEN and variable CURSEFORGE_PROJECT_ID as the upload of the files.
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Change the page. Leave off to only see what would change"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: curseforge-page
+  cancel-in-progress: false
+
+jobs:
+  page:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Get CurseForge's own tool, at the version we have read
+        working-directory: .github/page
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Bring the page up to date
+        env:
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+          MODE: ${{ inputs.apply && '--apply' || '--fields' }}
+        run: node .github/page/page.mjs $MODE
