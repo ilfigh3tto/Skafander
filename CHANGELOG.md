@@ -2,6 +2,24 @@
 
 All notable changes to Skafander. Dates are year-month-day.
 
+## [0.3.2] - 2027-01-01
+
+A small patch: your ship stays with you when you jump, and Skafander gets along with the other mods you have.
+
+### Fixed
+- **Your ship no longer vanishes when you jump.** As soon as the countdown began the whole hull could disappear, leaving you and the engine flames alone in the dark until the other side. Now it is there
+  from the countdown to the way out, from the cockpit and from outside.
+- **Halfway through the rift the view stays where it was.** For almost a second, anyone flying from outside used to end up inside the cabin, and the other way around.
+- The hole in space opens around your ship. It no longer covers it as you go in and out.
+
+### Together with other mods
+We played with twenty-four of the most popular ones at once: Embeddium, Oculus with shaders, Create, Eureka, JEI, Jade, Xaero's maps and more.
+- **`M` opens the route map again, and `B` your wrist computer.** With Xaero's maps installed you got their screens instead, and from the pilot's seat you could no longer jump. At the controls, and with the suit on,
+  our keys now come first.
+- **With Radium or Canary installed (Lithium for Forge) the game closed as soon as you opened a world.** They clash with Valkyrien Skies over how villagers look for a bed, and with us over one more thing. Skafander now
+  asks them to switch off just that piece, and you can keep them.
+- At the controls Jade no longer writes the name of the glass over the line that tells you where to go, and our gauges start below the minimap.
+
 ## [0.3.1] - 2026-12-31
 
 A small patch: the game no longer closes on you at an open hatch.
