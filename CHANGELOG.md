@@ -2,6 +2,17 @@
 
 All notable changes to Skafander. Dates are year-month-day.
 
+## [0.3.3] - 2027-01-01
+
+A small patch for five things that could ruin your evening.
+
+### Fixed
+- **With Physics Mod installed you could never leave Earth.** The countdown ran, and the ship turned back every time; and no other ship ever flew by. Now you jump, and the sky has company.
+- **With a shader pack on, the first space station was a tangle of sheets as big as the sky.** Now you see the station.
+- **With Tectonic installed, a world with a ship in it closed as soon as you came back to it.** Now it opens.
+- **Landing could close the game, or keep it from ever closing.** It happened to ships with an arm made only of machines: an engine alone on a hinge, for instance. Now they land like all the others.
+- **A ship left hanging in the air stays where you left it.** Fly far away and come back: it could fall a hundred blocks while nobody was looking, or shoot off into the sky.
+
 ## [0.3.2] - 2027-01-01
 
 A small patch: your ship stays with you when you jump, and Skafander gets along with the other mods you have.
