@@ -9,7 +9,7 @@ import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
 import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
-import { dirname, join, resolve } from 'node:path';
+import { basename, dirname, extname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -110,61 +110,73 @@ async function description(client) {
   }
 }
 
-/** Every picture is known by its title. The ones somebody added by hand stay, after ours. */
+/** The film in a YouTube address, whatever the address looks like. */
+const filmIn = (address) => (address ?? '').match(/(?:[?&]v=|youtu\.be\/|\/embed\/)([\w-]{6,})/)?.[1];
+
+/** The one in the gallery that stands for a line of the plan. A film is known by its address, a picture by its title: until we give it one, that is its file name. */
+function mine(shown, wanted) {
+  if (wanted.youtube) {
+    return shown.find((item) => filmIn(item.url) === filmIn(wanted.youtube));
+  }
+  const pictures = shown.filter((item) => !filmIn(item.url));
+  const file = basename(wanted.file);
+  return pictures.find((item) => item.title === wanted.title)
+    ?? pictures.find((item) => item.title === file || item.title === basename(file, extname(file)));
+}
+
+/** The ones somebody added by hand stay, after ours. */
 async function gallery(client) {
   const plan = JSON.parse(await text('gallery.json'));
   let shown = await ask(client, 'list_project_media');
-  const by = (title) => shown.find((item) => item.title === title);
   console.log(`gallery: ${shown.length} there now, ${plan.length} wanted`);
+  const right = (item, wanted) => item && item.title === wanted.title && (item.description ?? '') === (wanted.description ?? '');
   for (const wanted of plan) {
-    const there = by(wanted.title);
-    if (there && (there.description ?? '') === (wanted.description ?? '')) {
+    let there = mine(shown, wanted);
+    if (right(there, wanted)) {
       continue;
     }
     console.log(`  ${APPLY ? '' : 'would '}${there ? 'correct the words of' : 'add'} «${wanted.title}»`);
     if (!APPLY) {
       continue;
     }
-    if (there) {
-      await ask(client, 'update_project_media', { mediaId: there.id, title: wanted.title, description: wanted.description });
-      continue;
-    }
-    if (wanted.youtube) {
-      await ask(client, 'add_project_youtube_video', { youtubeUrl: wanted.youtube, title: wanted.title });
-      continue;
-    }
-    const before = new Set(shown.map((item) => String(item.id)));
-    const outcome = await ask(client, 'add_project_images', { imagePaths: [join(ROOT, wanted.file)] });
-    const refused = [outcome].flat().find((item) => item?.success === false);
-    if (refused) {
-      throw new Error(`${wanted.file}: ${refused.error ?? 'refused'}`);
-    }
-    let added;
-    for (let look = 0; look < LOOKS && !added; look += 1) {
-      if (look) {
-        await wait(PAUSE);
+    if (!there) {
+      if (wanted.youtube) {
+        await ask(client, 'add_project_youtube_video', { youtubeUrl: wanted.youtube, title: wanted.title });
+      } else {
+        const outcome = await ask(client, 'add_project_images', { imagePaths: [join(ROOT, wanted.file)] });
+        const refused = [outcome].flat().find((item) => item?.success === false);
+        if (refused) {
+          throw new Error(`${wanted.file}: ${refused.error ?? 'refused'}`);
+        }
       }
-      shown = await ask(client, 'list_project_media');
-      added = shown.find((item) => !before.has(String(item.id)));
+      for (let look = 0; look < LOOKS && !there; look += 1) {
+        if (look) {
+          await wait(PAUSE);
+        }
+        shown = await ask(client, 'list_project_media');
+        there = mine(shown, wanted);
+      }
+      if (!there) {
+        throw new Error(`«${wanted.title}» was sent, but it does not show up in the gallery`);
+      }
     }
-    if (!added) {
-      throw new Error(`${wanted.file} was sent, but it does not show up in the gallery`);
+    if (!right(there, wanted)) {
+      await ask(client, 'update_project_media', { mediaId: there.id, title: wanted.title, description: wanted.description ?? '' });
+      there.title = wanted.title;
+      there.description = wanted.description ?? '';
     }
-    await ask(client, 'update_project_media', { mediaId: added.id, title: wanted.title, description: wanted.description });
-    added.title = wanted.title;
-    added.description = wanted.description;
   }
   if (!APPLY) {
     return;
   }
   for (let look = 0; look < LOOKS; look += 1) {
     shown = await ask(client, 'list_project_media');
-    if (plan.every((wanted) => by(wanted.title))) {
+    if (plan.every((wanted) => right(mine(shown, wanted), wanted))) {
       break;
     }
     await wait(PAUSE);
   }
-  const order = plan.map((wanted) => by(wanted.title)).filter(Boolean).map((item) => item.id);
+  const order = plan.map((wanted) => mine(shown, wanted)).filter(Boolean).map((item) => item.id);
   const now = shown.map((item) => item.id).filter((id) => order.includes(id));
   if (order.length && String(order) !== String(now)) {
     await ask(client, 'reorder_project_media', { mediaIds: order });
