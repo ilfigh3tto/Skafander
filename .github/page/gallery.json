@@ -1,1 +1,111 @@
-[]
+[
+  {
+    "title": "This is Minecraft",
+    "youtube": "https://www.youtube.com/watch?v=uaJn8RUpcvY"
+  },
+  {
+    "file": "images/gallery/01_the_leviathan_from_above.jpg",
+    "title": "The Leviatano",
+    "description": "A flagship a hundred and eighteen blocks long. You fly it alone, and three fighters fit in its throat."
+  },
+  {
+    "file": "images/gallery/02b_suit_up.jpg",
+    "title": "Suit up",
+    "description": "One key, and the suit builds itself on you, plate by plate. Leave it standing and it waits for you."
+  },
+  {
+    "file": "images/gallery/02_a_night_ride_on_linfa.jpg",
+    "title": "A night ride on Linfa",
+    "description": "The moon of a giant with rings lights up where you walk. Pet that animal twice and it carries you."
+  },
+  {
+    "file": "images/gallery/03_frattura.jpg",
+    "title": "Space cracks open",
+    "description": "Hold your course for five seconds and you come out above another planet. No loading screen."
+  },
+  {
+    "file": "images/gallery/04_the_nest_at_dusk.jpg",
+    "title": "The Nest",
+    "description": "A village climbs around the largest tree of Linfa. One ramp goes all the way up."
+  },
+  {
+    "file": "images/gallery/05_night_race_in_cardo.jpg",
+    "title": "The Cardo Run",
+    "description": "An illegal race by night, through rings of light, between the houses."
+  },
+  {
+    "file": "images/gallery/06_the_mastiff.jpg",
+    "title": "The Mastino",
+    "description": "It lands on four legs and goes for a walk. Up walls, too."
+  },
+  {
+    "file": "images/gallery/07_the_spire.jpg",
+    "title": "The Spire",
+    "description": "A harbour of glass in orbit. Dock, get out and walk to all of it."
+  },
+  {
+    "file": "images/gallery/08_candida_under_the_ring.jpg",
+    "title": "Candida",
+    "description": "A white laboratory somebody left in a hurry. Only the turrets stayed."
+  },
+  {
+    "file": "images/gallery/09_a_turret_makes_up_its_mind.jpg",
+    "title": "Read its mood on its face",
+    "description": "The switch is on its back. Turn it off, take it home, and it will guard you."
+  },
+  {
+    "file": "images/gallery/10_cardo.jpg",
+    "title": "Cardo",
+    "description": "A city hanging inside a canyon: market, workshops, jobs, and a shuttle line you can ride."
+  },
+  {
+    "file": "images/gallery/11_the_shears_in_orbit.jpg",
+    "title": "The Cesoia",
+    "description": "Two blades thirty blocks long. Shut, it runs. Open, it turns on the spot."
+  },
+  {
+    "file": "images/gallery/12_the_guillotine_at_dusk.jpg",
+    "title": "The Ghigliottina",
+    "description": "Forty blocks tall, and it opens. Inside the blade there are five cannons, one above the other."
+  },
+  {
+    "file": "images/gallery/13_the_gorge.jpg",
+    "title": "The Gorge",
+    "description": "Sled races between the rocks. The walls come down while you run."
+  },
+  {
+    "file": "images/gallery/14_a_wreck_flies_again.jpg",
+    "title": "A wreck flies again",
+    "description": "Every fallen ship is a real one. Bring this one some plates and a battery, and it is yours."
+  },
+  {
+    "file": "images/gallery/15_pilota.jpg",
+    "title": "You fly it from the inside",
+    "description": "Sit down behind real glass, get up while it flies, walk around."
+  },
+  {
+    "file": "images/gallery/16_balena_hangar.jpg",
+    "title": "Ships carry ships",
+    "description": "Dock a small ship in the belly of a big one and the two travel as one."
+  },
+  {
+    "file": "images/gallery/17_sosta_zero.jpg",
+    "title": "Zero Stop",
+    "description": "A service station above your own world, with the last coffee before the void."
+  },
+  {
+    "file": "images/gallery/18_eclipse_over_the_nest.jpg",
+    "title": "The eclipse",
+    "description": "Every afternoon the sun drops behind the giant, and for three minutes it is night."
+  },
+  {
+    "file": "images/gallery/19_a_cave_with_a_sky_of_its_own.jpg",
+    "title": "A cave with a sky of its own",
+    "description": "Dive into the well in the woods, and look up."
+  },
+  {
+    "file": "images/gallery/20_lezione.jpg",
+    "title": "Hold W over any item",
+    "description": "An animated lesson shows you how it works, with your own keys."
+  }
+]

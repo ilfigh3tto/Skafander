@@ -99,9 +99,10 @@ async function description(client) {
     console.log('description: already right');
     return;
   }
-  const lost = [...wanted.matchAll(/!\[[^\]]*\]\(([^)\s]+)\)/g)].map(([, address]) => address).filter((address) => !html.includes(address));
+  const shown = [...wanted.matchAll(/!\[[^\]]*\]\(([^)\s]+)\)/g), ...wanted.matchAll(/<iframe[^>]* src="([^"]+)"/g)].map(([, address]) => address);
+  const lost = shown.filter((address) => !html.includes(address));
   if (lost.length) {
-    stop(`CurseForge drops these pictures from the description: ${lost.join(', ')}`);
+    stop(`CurseForge drops these pictures or films from the description: ${lost.join(', ')}`);
   }
   console.log(`description: ${APPLY ? 'changing' : 'would change'}, from ${bare(now.description).length} to ${bare(html).length} characters`);
   if (APPLY) {

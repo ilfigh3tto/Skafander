@@ -2,16 +2,312 @@
 
 All notable changes to Skafander. Dates are year-month-day.
 
-## [0.3.3] - 2027-01-01
+## [0.4.0] - 2027-01-02
 
-A small patch for five things that could ruin your evening.
+The Waking Forest: a moon that lights up when you walk through it.
 
-### Fixed
-- **With Physics Mod installed you could never leave Earth.** The countdown ran, and the ship turned back every time; and no other ship ever flew by. Now you jump, and the sky has company.
-- **With a shader pack on, the first space station was a tangle of sheets as big as the sky.** Now you see the station.
-- **With Tectonic installed, a world with a ship in it closed as soon as you came back to it.** Now it opens.
-- **Landing could close the game, or keep it from ever closing.** It happened to ships with an arm made only of machines: an engine alone on a hinge, for instance. Now they land like all the others.
-- **A ship left hanging in the air stays where you left it.** Fly far away and come back: it could fall a hundred blocks while nobody was looking, or shoot off into the sky.
+### The short version
+- **Linfa**, a new moon. At night it lights up under your feet. There is a village in its largest tree, a white laboratory where only the turrets stayed, and a tower of glass in orbit.
+- **New ships of every size**, from a scout that lives in the belly of a freighter to a flagship a hundred and eighteen blocks long. One walks up walls, one throws a smaller ship, and almost all of them have a home inside.
+- **Sled races in a canyon**, rivals with a face who wave or shake their fist, tournaments, and races that go on whether you join them or not.
+- **Fallen ships to explore.** Somebody lives in one out of five. One of them can fly again.
+- **A suit that builds itself on you**, plate by plate, and can stand next to you and wait.
+- **Shields, batteries and cables that plug themselves in**, on board and at home.
+- **A new world is yours from the first minute**: no arrows, no radio calls, and a ship in the meadow if you want one. A brand new story is on its way, and comes with the next version.
+- **It speaks twenty languages**, lessons, people and jokes included. New: Russian, Ukrainian, Polish, Turkish, Chinese, Japanese, Korean, Indonesian, Vietnamese, Thai, Filipino, Hindi, Arabic and Persian. Hindi, Thai, Arabic and
+  Persian are now drawn the way they are written, in the whole game: Minecraft alone takes their letters apart.
+- **Much smoother**, and a gigabyte of memory lighter.
+- **Gets along with other mods**: Distant Horizons, Physics Mod, First-person Model and Epic Fight were all tried, and everything that broke was mended.
+
+Everything else is below, in detail.
+
+### Your world, your way
+- **Make a new world, and say if you want a ship waiting for you.** Then it is Minecraft as always, survival or creative, with planets and cities out there and nobody telling you what to do. Would you rather have
+  somebody point you at the next job? Ask for it in the Pilot's Manual.
+- **A brand new story is on its way.** Its card is already there when you make a world, still asleep: we are writing it again from the first minute, and it comes with the next version. If you started the old one
+  in an earlier version, it is still there for you to finish.
+- **Free means free.** No radio calls, no arrows, no "go there next". You still read how to fly, and what your ship is missing.
+- **The main menu is ours**: you drift in orbit above your world, among the ships, with our name on top in hull plates. Every button is where it was, other mods' buttons too. Don't like it? One switch in the video settings.
+
+### Linfa
+- **A new world**, under a giant planet with rings that never leaves the sky. During the day the light crosses its face, and the shadow of the rings falls on its bands.
+- **Three forests in one**: turquoise, blue and violet, fading into each other as you walk. At night the dark stays dark, and only the tips, the drops on the vines and the sap in the bark glow.
+- **It feels you.** Feelblooms open in a wave as you pass and close behind you. Shyferns unroll when you come near and snap shut if you brush them. The moss lights up under your boots and keeps your
+  footprints for a few seconds. Swarms of tiny lights scatter when you run into them.
+- **Velellas**, jellyfish that swim in the air. Stand still and they come and look at you. Pet one and it follows you.
+- **Lanternbacks** graze on glowing moss and keep the light in the glass hump on their back: at night a herd is a row of walking lanterns. Run at them and they all go dark and bolt. Pet one twice and it
+  carries you.
+- **The undergrowth is alive with places**: fallen trunks hollow enough to walk through, others lying across a gorge like bridges, boulders in moss hats, arches of old roots, pools that glow from below, and
+  trails the herd has worn into the ground. Follow one: they always lead somewhere.
+- **The Colossi**, trees sixty blocks tall that stand on their own roots. Walk in between the legs and there is a hall with a ceiling of glowworms and a pool in the middle; outside, a ring of mushrooms you can
+  see from the sky. The fungi on the bark are a staircase.
+- **Light trees in four shapes and three ages**, dark on top and lit from below like real glowing mushrooms, with threads of bright drops hanging from the rim.
+- **Islands in the sky come in families**: a mother as big as a hill, with a lake whose water falls all the way to the forest, and smaller ones tied to her by bridges of living roots.
+- Stone columns with bridges, a garden of trees made of light, a shallow shining sea with lily pads as big as landing pads.
+- **Every afternoon there is an eclipse.** The sun drops straight behind the giant: for three minutes it is night, a ring of fire hangs in the sky and the forest wakes up. Then morning comes a second time.
+- **Linfa is made for the dark**: with the eclipse and a longer night, more than half of every day belongs to the lights.
+- **In the dark the forest breathes.** Every couple of minutes a light is born somewhere in the woods and passes from one block to the next, never twice the same way, slow enough to walk beside. The trunks carry
+  it up into the crowns; flowers, fireflies and beasts answer as it goes by.
+- The water glows wherever something touches it: your legs, the rain, the wind of an engine. Fireflies blink all together, then fall silent all together.
+- **Caves with a sky of their own**: a round well in the woods, a lake below, and a ceiling of threads and tiny lights. Dive in, or take the tunnel.
+- Milky air among the trees, violet in the garden, wide open over the sea, and a low mist that fills the hollows at dawn.
+
+### The Ear, and the way there
+- Somewhere on Earth stands a giant radio telescope that nobody has listened to for a hundred years. Pull the lever: the lights come back one by one, the dish tears free of its ivy and turns until it
+  finds something. Then it plays you what it hears.
+- **Whoever listens learns the way.** A fourth world appears on the route chart, and in the sky of all the others. Some nights the same song reaches the radio of your ship.
+- You come out in the dark, with the ringed giant in front of your nose and the moon at your feet.
+- **Nobody sells plasma on Linfa.** The crowns of the light trees are full of it: pour them into the plasma port, eight are enough to get home.
+
+### The Nest
+- **The largest tree on Linfa grew around a Beacon and swallowed it whole.** Only three black horns stick out of the crown. The Beacon inside never went out: every eight seconds a light runs down the trunk and along
+  the roots, and by night you can see it from the forest.
+- **A village climbs around the trunk** on six fungi as wide as town squares: a kitchen with one long table, the thread shop, woven houses with glowing portholes, an inn with beds, a swing for the children, and the
+  oldest of them all at the top. One ramp goes all the way up, and a ring of mushrooms in the meadow marks where to land.
+- **The Veli live there**, tall and slow, under mushroom hats. They say little, and when they do their freckles light up. If you have already lit the Beacon on Ruggine, they have something else to tell you.
+- It stands right below the place where you arrive, the same in every world.
+
+### Candida
+- **A white laboratory, abandoned in a hurry**, standing on a mirror of pink light. A light tree has grown through its heart, floor after floor, and now comes out of the roof. There is one a walk away
+  from where you arrive, others are much farther.
+- Glass halls, a greenhouse whose ceiling is the bottom of a swimming pool, a cell broken from the inside. The radio in the canteen is still on.
+- **The turrets still guard it, and you can read their mood on their face.** They squint at you first: you have a second to hide. They see badly if you crouch, and nothing at all behind their back.
+- Their switch is right there, on the back. Turn one off, carry it away, put it down wherever you like: from then on it defends you, smiles when you come home, and works aboard a ship too.
+- A redstone signal sends a turret to sleep. In the control room there is a lever for all of them, if you can get to it.
+
+### The Spire
+- **A harbour in orbit above Linfa**, and the first thing you see when you come out of the rift: a glass needle a hundred and fifty blocks tall, with a vein of living light running up the middle and a drop of
+  light turning over the tip.
+- Six landing pads with plasma pumps, a round promenade with the moon under your feet, a greenhouse where Linfa already grows, a diner, bunks and an observatory with a map of the sky. You can walk to all of it.
+- Cargo ships come and go on their own. Someone sells seeds and mosses to plant at home: they glow there too.
+
+### The Gorge
+- **Sled racing**: three kilometres of canyon on Ruggine, with tunnels, arches, jumps, shortcuts and boost strips. Five rivals, every one with a sled of its own, and up to three players.
+- Auntie Gravel lends you a sled. Win once with it and it is yours. Ask in Cardo where the sleds run, and a mark shows you the way.
+- **Six sleds, six animals.** The Lizard, the Beetle, the Fishbone, the Green Lizard, the Hare and the Boar were drawn on paper first, with their weight, thrust and balance worked out, and you can tell them
+  apart from behind through the dust.
+- **Hit the brakes and they open up**, each in its own way: the Hare pricks up its ears, the Beetle lifts its wing cases, the Fishbone raises its tail. In a corner only the inner side opens, to help you round.
+- The nose rises when you floor it and dips when you brake, more or less depending on where the engines push.
+- Sleds hover a step above the ground, follow every bump, jump with `Space` and slide a little in the corners. Build your own: any ship with skids and no antigravity core is a sled.
+- **The walls come down while you race.** An orange ring on the ground shows where each boulder will land, and the other side of the road is always open. Hit one and it bursts into pieces: you stumble,
+  nothing breaks. Different places every race.
+
+### Racing
+- **You can see the track.** A road of light runs along the whole course. Green means go; it turns amber, then red, where you have to brake at the speed you are doing right now. Three big arrows light up before every
+  sharp bend, and on the grid the road starts right under your ship.
+- **Lose your way and the road comes back for you**: an amber strip starts from your nose, bends the right way and leads you back. Still lost? After a few seconds they put you back on the road.
+- **The whole track hangs above the market square**, small and glowing, with the ships running along it while a race is on, and a strip of light leads from there to the pad where you sign up.
+- **Your rivals learned to fly.** They look at where the road will be half a second from now, brake behind you, wait for room and go past. They don't scrape the walls and they don't ram you any more. They still daydream now
+  and then: that's your moment.
+- **They grow with you.** Against somebody who has never won they hold back. Every time you win they push a little harder, until they give everything they have.
+- **Slipstream.** Two white ribbons trail from the wings of the ship in front. Tuck in between them: the wind drops, and you go faster.
+- **Get stuck or lose your way and you are back on the road** a few seconds later, pointing the right way.
+- Real fireworks at the finish, in the colours of whoever crosses the line.
+- **They race without you, too.** Walk up to the pad in Cardo at night, or to the camp at the mouth of the Gorge, and they are already at it: engines echoing between the walls, ribbons in the air, the standings
+  sliding into view as they pass. After the finish they fly a lap of honour over the rooftops, drop back into their slots and go again.
+- **Want in? Just say so.** Your spot is kept while they finish the lap. Then you are sitting on the grid, watching them come down out of the sky one by one and line up next to you.
+- **Three races make a tournament**: five points for the winner, then three, two and one. Whoever scores most wears a little gold crown next to their name until somebody takes it. When you join, a new one begins.
+- **They have fans.** After dark a handful of people gather on the edge of the pad in Cardo, waving a flag in the colours of their favourite pilot, and jump up and down when a ship goes by. One of them should be in bed.
+- They only race when there is somebody around to see it, and never on a PC that is already struggling. Server owners can turn it off.
+- On two nights of the year, the real one, look up when you are in Cardo.
+
+### Somebody at the controls
+- **Every rival in a race is a person now**, with a face and a suit of their own. They turn their head to watch you go by. Overtake one and you get a wave, or a fist, depending on who it is. At the finish line they
+  cheer.
+- Couriers and private pilots wave too, when they say hello on the radio.
+- **Your ship no longer vanishes in the rift.** As soon as the countdown began the hull disappeared, leaving the flames and the pilot floating in nothing. Now it stays with you from the first number to the last,
+  whether you watch from the cockpit or from outside.
+- **Pilots of other ships face forward.** Only the ones flying north did: pirates, patrols and couriers heading south were steering with their backs to the road.
+
+### Cardo
+- **The shuttle stops have doors**, like an underground station: a wall of glass along the edge, and two doors that slide open when the shuttle is right behind them. The shuttle opens its own. Walk through and you are
+  aboard, no key to press. Towns in worlds you already have are brought up to date by themselves.
+- **Everything that flies over Cardo has somebody at the wheel**, and you can see who. Look through the windows: the taxi has leather seats, a running meter, dice on a string and somebody's suitcase; the shuttle
+  has hanging straps, a map of the stops and a full luggage rack; the long liner has a bridge with its captain and first mate, and a saloon with velvet armchairs and a lamp on every table. Fly close and
+  somebody waves. At night their windows glow from the other end of the gorge, and not one of them leaks air.
+- **The traffic is solid now.** Jump on the roof of a shuttle and ride it across the gorge: it carries you, block for block, and when you jump you land on it again. A taxi pushes you out of its way, and a ship that flies
+  into one bounces off, each by its own weight, while the other one swerves and honks.
+- **Nothing hangs from nothing any more.** In Cardo and everywhere else every lamp has its chain, every awning its poles, and strings of lights, flags and washing are real ropes stretched from wall to wall.
+  Towns and stations in worlds you already have fix themselves when you get there, and what you built in them stays.
+- **Two sliding doors side by side become one wide door**, with one frame and one drawing across both, each half sliding outwards. Yours too.
+
+### New ships, and ships inside ships
+- **The Colibrì**, a one-seat scout small enough to live in the belly of a bigger ship. Its wings stand straight up to get in and come down flat outside: with them spread it turns around in just over a second. Two of them
+  fit in the hold of a Balena.
+- **The Leviatano**, a flagship a hundred and eighteen blocks long that one pilot can fly. It opens its jaws, and there is room in its throat for three fighters; behind them, corridors, a bridge and eight
+  bunks.
+- **The Stiletto**, a two-seat fighter from Linfa: a blade forty blocks long.
+- Three paint schemes each for the Colibrì, the Stiletto, the Calabrone and the Mastino.
+- **Too big for a bay? They print it in the sky.** The ship dealer in Cardo sells the big ones too: they grow above the rooftops and wait for you up there. Step into the column of light underneath and it lifts you to the helm.
+
+### A blade, a bow and a sling
+- **The Cesoia**, a one-seat fighter: two blades thirty blocks long that swing open on their screws, with a gun of five barrels between them and a missile rack in each. Shut it runs. Open it turns on the spot, and the
+  barrels fire one after the other, faster and faster.
+- **The Ghigliottina** is forty blocks tall: clouds pass right through the middle. The blade opens, and inside it five cannons stand in a column.
+- **The Balestra carries a small ship in front of it**, the Quadrello, held between two arms and a string of light. Walk through the door from one into the other, let go, and it throws you.
+- **The Fionda** is a glass bubble at the end of two beams of light, with brakes that rise like wings. It starts like a stone from a sling. It is the ship they lend you for the race in Cardo.
+- All of them can be boarded on foot, from a ramp at the back, and come in four colours. The Fionda is far too small for a ramp.
+
+### Somebody lives here
+- **There is a home inside your ship now.** Twenty-three ships have one, and you can tell who lives there by what is lying around: the Aguglia is a flying post office, the Segugio writes fines at a desk in front of
+  its own cell, the Manta keeps the good cargo under the carpet. Get up from the controls and have a look: you can walk to all of it.
+- **Every ship can be boarded on foot**, from the ground to the controls. On the Calabrone, the Leviatano and a few others you had to fly in.
+- **The big ones have neighbourhoods.** A vegetable garden runs under the back of the Balena, the Leviatano has a square with street lamps and a market, and inside the Ghigliottina the shelves climb for
+  thirty-two blocks, with a bed at the very top.
+- **Planters**: a box of soil for what you grow and what you pick, from carrots to feelblooms. Plants in the ground stay behind when a ship takes off. These come along.
+
+### Four new ships
+For sale at the gorge of Cardo, four paint schemes each.
+- **The Falcata**, a fighter for two with four wings that open like sickles. You board from the back, between the engines. Two hunters live inside.
+- **The Eclissi**, a one-seat fighter: two horns of a black moon, and a stolen star chained between them. Light it, or put it out.
+- **The Lanterna**, a disc that flies any way it likes. It has no door: walk under its belly and the green beam pulls you up, to a garden, a museum and the room with the lamp.
+- **The Candela**, a rocket with a firework maker's shop inside. Look at it from behind: every engine burns in its own colour.
+
+### Colour the fire
+- **Engines burn in the colour you want.** Click a nozzle with a dye: that engine changes, and so does every engine touching it. Seven flames. Black brings the original back.
+- **The caged light** is a star you can put at home, too: a click lights it, sneak to make it grow, and a dye changes its colour.
+
+### Ships that walk
+- **The Mastino lands on four legs and goes for a walk**, up walls and across ceilings too, with your view turning along with its roof. Switch it off with `I` and it stays right where it is.
+- It feels a wall long before it touches it and goes up in one slow curve, one foot after the other, over the top and down the other side.
+- It works for the ships you build: give them legs made of hinges, and they find their own step.
+
+### Airbrakes
+- **A new way to set a hinge: Airbrake.** No key to bind. Whatever is on its arm opens by itself when the ship slows down, and in a turn only on the inner side. Put one on each side of anything you fly.
+
+### Tools
+- **The plasma cutter** opens a doorway two blocks high in whatever is in front of you, wrecks and flying ships included. It runs on charge, and fills up next to a battery.
+
+### Wrecks, properly wrecked
+- **Every fallen ship is a real ship now**, one you could have flown: it broke where its frame is weakest, slid as far as its speed would take it, and it lies there crooked, with its furrow behind it, the sand
+  piled up in front of its nose and the pieces it lost along the way.
+- The Dardo stuck in the ground up to its cockpit, with its tail ten metres up. The Mulo snapped in half. The Segugio with a hole in its side big enough to see its ribs. The Paguro where a hermit has moved
+  in, and hung out his washing.
+- **There is one Balena in the whole world**, broken in two on the salt flats. You can walk through its crooked corridors.
+- **The Manta can be saved.** It only lost a wing. Bring twenty pieces of hull and a battery to its core, a few at a time if you like, and it gets back up. It's yours, rust and all.
+- **There is always a crate worth the walk**, and one wreck in five has somebody living in it. A thin line of smoke means broth, a bed and somebody who has been talking to himself for too long. Painted teeth and a red
+  light mean turn around.
+- **Listen before you look.** The plates groan when the wind pulls, a loose one bangs, the hull ticks when the sun goes down. And the radio keeps repeating the last thing it ever heard: every wreck has its own.
+- Take the others apart: their engines and plates are still good.
+
+### Power and shields
+- **One battery on board is a shield.** Shots and missiles stop on a honeycomb of light and cost charge; the hull stays whole. When the charge runs out the shield drops, and comes back by itself.
+  The bigger the ship, the bigger the honeycomb: you see a hit from far away. And when a shield gives way it breaks off all around the hull, a wave of cells starting from where the last shot landed.
+- **You never have to wire anything.** Place a battery near a sunflower, a redstone lamp or a machine from another mod near a battery, and a cable crawls over by itself, along the floor, up the wall and
+  through it, and plugs in. Land near a battery and your ship plugs in too, like a car at a charging point. Sneak while placing if you would rather choose.
+- **Or lay the cable your way.** With the link tool click a battery or a lamp, whichever comes first, then click the walls, the floor or the ceiling where the cable should go, and end on the other one. You see the whole
+  way in light before you lay it.
+- **Redstone lamps light up without redstone.** Lamps that touch are one light; click one with an empty hand to switch them all off. One battery keeps forty of them burning all night.
+- **Catch the lightning.** Put a lightning rod on top of a battery, and the first storm fills four of them in one strike.
+- Batteries placed side by side become one, with one cage and one light. The sunflower opens at dawn and follows the sun, and it charges machines from other mods too.
+
+### The suit on your back
+- **The rig has its own slot**, next to the shield. Wear any armour you like: the suit folds out over it, and the two protect you together.
+- **The suit builds itself on you, piece by small piece.** Press the suit key: the cloth runs ahead with a thread of light along its edge, and right behind it hundreds of little plates tip over one after the other, from
+  your back around to your chest, down the arms to the fingers, down the legs to the boots, up over your head; the visor drops last. Two seconds and a bit. Press again and the wave runs back into the rig, which stays on
+  your back. Through your own eyes you see the gloves close on your hands and the helmet close around your head.
+- **`N` leaves it standing in front of you.** The pieces lift off, swing around you and build the same suit one step away: whole, empty, looking at you. When you walk up to it the visor lights up. Press `N` again, or click
+  it, and the pieces come back to you. Change your mind half-way and they turn around.
+- **Call it from far away** and it comes flying: first a green star, then a whole suit with nobody inside. It never stops: while it flies at you the pieces leave it and close around you, chest first, and by the time it
+  reaches you it is already on you. It finds its way around walls and through doors, it keeps up with a ship, and if you are falling it does not wait to stop.
+- **Put it on like any armour.** Drag the pieces into the armour slots, in any order: close the inventory and the suit closes around you by itself. What is inside the rig shows through in those slots, and they stay free for
+  the armour you wear underneath.
+- Left aboard a ship it stays exactly where you put it, whatever the ship does, however fast she goes, and wherever you call her from.
+- It is not easy to lose: in mid-air `N` does nothing, and where there is no air you have to press it twice.
+- **Take the rig from the creative tab and you have the whole suit**: helmet, leggings and boots are already inside. In creative an empty rig fills itself the moment it closes around you; in survival, hover it and it
+  tells you which pieces you still have to build.
+### Sounds
+- **Every block sounds like what it is.** Batteries, engines, seats, cannons, tanks and screens used to sound like the same sheet of metal. Now an engine lands with a thud of cast iron, an empty tank booms, a
+  computer clicks into place, a seat is leather, a cannon cocks, a gasket is rubber and a crate is wood with a latch. Twelve new families, 120 new recordings, all real. Hull plates have twice as many.
+- Every sound is a real recording.
+- **You hear the suit build itself**: hundreds of small real clicks, locks, ratchets and the dial of an old phone, as thick as the plates that are closing at that moment, two little motors climbing in pitch, and a thump
+  when the pack locks onto your back.
+- **A healthy ship is quiet.** In flight you hear engines, wind and turbo, and nothing else: no creaking, no ticking, no rattling. If something bangs, something hit you.
+- **Flip the master switch and hear the ship come alive**: a real lever, a generator gathering speed, every lamp catching with its own starter, the screens last. When a hit makes the lights fail, the engines sag with
+  them.
+- **Ships have a voice.** No words: the song of a real humpback whale, heard through a hull. It wakes up, greets you, warns you, worries about you. The bigger the ship the deeper the voice, and no two sound the same.
+- **A hole in the hull has a sound and a place.** The air whistles out of a crack or roars out of a breach, right where you have to patch it, while a submarine's gong beats. As the air runs out everything fades, until
+  all that is left is your own breath.
+- **Engines close to the ground**: water boils and sprays, sand hisses, snow and leaves fly.
+- **Every sled in the canyon has its own engine.** Granny Turbine hums like a ship's engine room, Matchstick screams, the Surveyor never misses a beat, Quarter Past is an old diesel, Marbles is a go-kart
+  held together with tape. Close your eyes and you know who is about to pass you.
+- Sleds hiss over the sand, tear it open when they drift and slam their belly down after a jump. The crowd at both ends of the canyon hears you coming, and lets you know.
+- **Linfa breathes, and you can hear it.** The wave of light comes from far away like surf made of leaves; just before it reaches you the forest draws a breath, and lets it go as the light passes. When the
+  sun slips behind the giant the air turns cold and whoever was singing stops halfway. When it comes back it is morning again: one voice, far off, then the others.
+- **The turrets sound like a puppy inside an old television.** They ask, they growl as much as a small box can growl, they sigh when they lose you, they cheer when you come home.
+- **The shield rings like a dome of glass**, lower and lower as the batteries run down, until it slides apart. The plasma cutter spits, hisses, and drops the wall at your feet.
+- The Spire has its own quiet life: crates at the quay, a small forest behind the glass, the vein that sings in the middle of the tower. Under Linfa the caves answer every drop.
+- Walking ships shake the ground they walk on. Sunflowers open one petal at a time.
+- **Four ships you know with your eyes closed.** The Cesoia scissors open and its five barrels take turns, slowly at first, then ten shots a second. The Ghigliottina swings open like a vault and fires five
+  naval guns from top to bottom: one cut, once a second, straight through the hull behind. The Balestra bends its arms, strings a rope of light and throws the small ship out at sixty blocks a second. The
+  Fionda draws back on "three, two, one", snaps on "go", and its two beams whistle louder the faster you fly.
+
+### For every PC
+- **Much smoother.** Standing next to your first ship: 253 frames a second instead of 174. Turning around at Sosta Zero: 443 instead of 283. The slowest frames, the ones you feel as a stutter, now take about a third of the
+  time. Nothing looks any different. (Measured on one PC: RTX 4060, i7-12700, 1080p.)
+- **Fewer stops.** Coming back to land you have already explored asks less of the game, arriving at a Beacon no longer holds everything still for up to two seconds, and a ship that is waking up with you on board
+  doesn't make everybody else wait. Animals and things lying next to a ship no longer hold up the game to find out whether there is water on board, and a big ship, or one with four moving wings, leaves the ground
+  in one go.
+- **The first look no longer freezes the picture.** The sky of space, the creatures and the people of Cardo are read from the disk before you get there, not at the moment you see them.
+- **The game measures itself while you play** and decides on its own how much dust, how many holograms and how much traffic to draw. No menus to fight with: on a modest PC it goes light, on a strong one
+  everything is on. If you want the last word there is one button at the bottom of the video settings. What happens in the game never changes, only how much of it is drawn.
+- **A gigabyte lighter.** Standing in the market of Cardo the game asks your PC for one gigabyte of memory less, and the more you travel the more you save. The physics used to keep a copy of all the land around you, even
+  with no ship in sight. Now it only gets the land a ship can actually reach.
+- **No more frozen screen when you enter a world.** It used to stand still for three to six seconds, and again every time you changed planet.
+- Arriving somewhere new, coming back to a city, walking up to a large ship: the world no longer stops to think about it.
+- Raindrops, smoke and the dust your engines kick up cost less than half of what they did next to a ship.
+
+### Together with other mods
+- With Embeddium the world is drawn by Embeddium, and our own shortcuts step aside.
+- **With Distant Horizons you see the land for miles, and then the planet.** Its flat world used to cover ours on the way up, and its clouds hung in space like white sheets as big as a station. Now one melts into the
+  other while you climb, and up there the sky is ours again.
+- **Any Forge from 47.2.0 on will do.** With anything older than 47.3.0 the game used to stop at an error screen.
+- With First-person Model the dashboard, the pilot's hands and the wrist computer used to disappear. Now that mod steps aside for as long as you need them, and then you see your own body again.
+- **With Physics Mod you could not leave Earth**, and no other ship was ever in the sky. Both work now.
+- With Epic Fight the wrist computer opened but you could not see it, and the suit vanished for a few seconds. Not any more.
+- **With a shader pack, a station seen from far away was a tangle of sheets as big as the sky.** It looks like a station again. And the little ship next to your controls stays in front of storms and auroras.
+
+### In your language
+- **Skafander now speaks Spanish, Portuguese, German and French** too, next to English and Italian: lessons, people, signs and jokes, all of it. It follows the language you play Minecraft in.
+- **The keys you read are the keys on your keyboard.** On a French one the cables used to say `W` and `A` where you had to press `Z` and `Q`, and whoever had changed the keys read the old ones.
+
+### Easier to build
+- **One antigravity core and one gyroscope are enough for any ship**, from a one-seater to a flagship: the core sets itself to the weight, the gyroscope to the size. A small ship snaps around, a giant takes its time, a fighter
+  with big engines turns faster than a freighter. More of them only make it a little nimbler. The lessons and the starter kit say the same.
+
+### Getting in and out
+- **Glass is glass.** Click a canopy and it opens, click it again and it closes. To sit down, click the seat, or look at the place where the pilot would be. And a ship you walked into no longer throws its nose open
+  when you get up.
+- **Ramps and hatches are solid while they move.** One that closes on you pushes you out of the way, one that rises with you on it slides you inside, and you can't fall through a ramp that is still coming down.
+- **Walk around in a fast ship.** Friends who were on their feet while you raced along could not breathe, sit down again or open a door: the server thought they were still a few blocks behind. Not anymore.
+- **The seat next to the pilot is free again.** As soon as the ship leaned to one side, every seat beside a taken one said "someone's sitting here". Now your friend can sit down whenever they like.
+- A double door that is open lets you through even when the ship stands on her tail.
+- **Get up in mid-air and the ship waits for you exactly as you left it**, even with its nose pointing at the sky, engines burning low. From a cockpit too small to stand in you end up on its back, not in thin air.
+
+### Smoother in the air
+- Flying towards land that isn't there yet, a ship slows down gently instead of braking and starting again over and over.
+- Wings, tails and arms stay on their hinges in the tightest turns: they used to drift away from the hull for a moment.
+- No more kicks out of nowhere while turning around or opening the wings.
+- Racers no longer disappear in front of whoever is watching them.
+
+### If something goes wrong
+- **Every ship could freeze for good the first time you reached a new world**, until you left the game: the physics of Valkyrien Skies 2.4.11 tripped over its own list of worlds. It doesn't any more.
+- **Ships that appear in front of you are born whole**, on a slow PC too. A rival, a passing courier or the ship they lend you could lose a wing in the very moment it appeared.
+- **Near a ship you could be thrown out of your own world.** Messages about ships were read at the wrong moment, and now and then a list broke in half. They wait for their turn now.
+- A lamp or a torch knocked off a ship drops like any other thing. It used to fall through the ground, for ever.
+- **With Tectonic installed, a world with a ship in it would not open again.** It does now.
+- **Leaving a world could freeze the game for good, without saving.** An arm made only of machines was enough, an engine alone on a hinge for instance. Landing that ship works now, and leaving always does.
+- **A ship you leave hanging in the sky is still there when you come back.** It used to drop a hundred blocks while nobody was looking, and now and then it shot away for good.
+- Stepping from one ship onto another could throw you twenty-eight kilometres away. Not any more.
+- Somebody resting on the «You died!» screen no longer slows the game down for everybody else.
+- In creative, a second suit no longer throws the first one away, with everything inside it.
+- **You cannot lose your suit any more.** If a command, a clean-up mod or a bad crash makes it vanish while it stands somewhere, press `H`: it comes back exactly as it was. Mods that gather your things when you die used to
+  swallow it: now it stays on your back. And when you punch it to pick it up it goes into your pocket, not on the floor of a moving ship.
+- **There is a net under the trapeze.** If one piece of the mod trips, a trail, a radio, a passing ship, only that piece sits down for a few seconds and the game goes on. The details are in the log, ready to be sent to
+  us.
+
+### Looks
+- Rockets end in a ball of fire that rolls out and turns into black smoke. Wounded ships trail soot, jets and pistons puff real steam, and close to the ground they pick up the colour of the dust.
 
 ## [0.3.2] - 2027-01-01
 
@@ -196,9 +492,6 @@ Stolen Wings: a ship of your own in the first minute, a sky full of people, and 
 - Shuttles, taxis and barges live in the video card: at every frame the processor only says where they are.
 - On a slow PC the ship waits for you: it does not leave while you are still loading.
 - Couriers, patrols and pirates used to stop the game for a second or two when they appeared. The place where their ship is put together is now made ready eight seconds before.
-- **On a busy PC ships no longer fly in slow motion.** With other programs running, their physics went at a third of its speed; now it keeps its pace, and the first lift-off takes a second and a half
-  instead of seven. If the world stops for a moment, your ship waits for it instead of flying on by itself.
-- Racing over new land, or meeting a bee, no longer stops the game while the ground is being made.
 
 ### Lessons
 - Hold `W` over the new things too: cladding, ramps and canopies, the projector, the wrist computer and the tether. Every colour of a plate opens the lesson of its shape.
@@ -223,7 +516,7 @@ Stolen Wings: a ship of your own in the first minute, a sky full of people, and 
   in the colour of the ground: yellow from sand, white from snow, blades of grass from a meadow. The closer you are and the harder you push, the more of it.
 - New sounds everywhere there was none: the rift, the run, the chase, the gorge and its shuttles, wings, canopies, the wrist computer and the tether.
 
-## [0.2.0] - unreleased
+## [0.2.0] - 2026-12-30
 
 The Beacon Routes: somewhere to go, somebody to meet, somebody to run from, and a light to turn back on.
 

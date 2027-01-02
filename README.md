@@ -7,9 +7,9 @@ Minecraft Java 1.20.1 · Forge · <a href="#in-italiano">in italiano</a></p>
 
 <p align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/skafander"><b>Download it on CurseForge</b></a></p>
 
-https://github.com/user-attachments/assets/6907b4aa-0e7d-45a9-9ef9-557926bfe9ba
+IL-FILMATO-SI-CARICA-ALLA-PUBBLICAZIONE
 
-<p align="center"><sub>«Stolen Wings», filmed in the game: the letters are really there, in the street. <a href="https://github.com/ilfigh3tto/Skafander/releases/download/v0.3.0/skafander-stolen-wings.mp4">Full HD, 60 frames a second</a>. The <a href="https://github.com/ilfigh3tto/Skafander/releases/download/v0.1.1/skafander-trailer.mp4">first trailer</a> is still here too.</sub></p>
+<p align="center"><sub>«This is Minecraft», filmed in the game. The giant words are only there for the video: the ship, the space and the glowing moon are not. <a href="https://www.youtube.com/watch?v=uaJn8RUpcvY">On YouTube</a>, <a href="https://github.com/ilfigh3tto/Skafander/releases/download/v0.4.0/skafander-this-is-minecraft.mp4">in Full HD</a>.</sub></p>
 
 ---
 
@@ -19,7 +19,7 @@ where you mounted it, and if you hang two thrusters on the left wing only, you w
 You also get a pilot suit that unfolds from a backpack, flies on its own thrusters and can call the ship over when you have parked it
 somewhere silly.
 
-> **Version 0.3, beta: Stolen Wings.** A new world starts with a ship: follow the column of light, sit down, hold `Space`. Expect rough edges, and back up any world you care about. Worlds
+> **Version 0.4, beta: The Waking Forest.** A new world starts with a ship: follow the column of light, sit down, hold `Space`. Expect rough edges, and back up any world you care about. Worlds
 > started with an earlier version keep going, and find the new places waiting.
 
 ## What makes it different
@@ -27,14 +27,14 @@ somewhere silly.
 - **You can be flying in a minute.** Buy a finished ship, steal one, or take the one a new world leaves you. Building your own is there whenever you feel like it.
 - **You wire it yourself.** Click the seat with the Link Tool, click an engine: a cable appears and the engine works out which key it should
   answer to from the way it points. Sneak and click the seat to link everything at once.
-- **It flies like it weighs.** A light ship turns on a coin, rolls, loops and flies upside down. A heavy one with a single gyroscope politely refuses.
+- **It flies like it weighs.** A light ship turns on a coin, rolls, loops and flies upside down. A freighter politely refuses.
 - **Wings that move.** Small ships open them to turn and shut them to run, lift the canopy, lower the ramp.
-- **Close the door behind you.** In space you breathe inside a sealed ship, and only there. Lose a block and the air rushes out, with everything that isn't tied down. Put any block in the hole.
-- **A ship with a mind of her own.** Tell her from your wrist: she follows you, she defends you, and if you are badly hurt she lowers the ramp next to you and flies you out.
 - **There is an up.** Keep climbing: the sky turns black, the stars come out and your feet leave the floor. The planet below is your own world, with its
   real seas and coasts. No loading screen.
 - **Get up and walk.** Set the autopilot, leave the seat and look out of the window: the floor stays under your feet while the ship turns.
 - **Ships carry ships.** Docking Clamps lock a small ship inside the hangar of a bigger one, and the two travel as one.
+- **The suit comes when you call.** Leave it standing somewhere, walk away, press `H` once: it comes flying, and it is already closing around you, plate by plate, before it has stopped. In space too, and while you are falling.
+- **Power that plugs itself in.** Put a sunflower panel near a battery and the cable starts on its own. Batteries placed side by side become one. Land near one, and your ship plugs in by itself.
 - **Buttons that do things.** Plasma cannons, homing missiles, and six buttons on the dashboard for lights, hatches, force fields and anything redstone.
 - **It explains itself.** Hold `W` over any Skafander item in your inventory and an animated lesson shows you how it works.
 
@@ -45,7 +45,18 @@ somewhere silly.
 | ![Cables](images/06_cavi.jpg) Cables show which key moves what | ![Scan](images/07_ologramma.jpg) One click shows what will take off |
 | ![Cannons](images/08_cannoni.jpg) Plasma cannons at night | ![Suit](images/09_tuta.jpg) The suit closes plate by plate |
 
-## New in 0.3
+## New in 0.4
+
+| | |
+|---|---|
+| ![The Nest at sunset](images/25_nido.jpg) **Linfa**, a moon that lights up at night wherever you walk, and the village around its largest tree | ![The Spire](images/26_guglia.jpg) The **Spire**, a harbour of glass in orbit, under a giant with rings |
+| ![Candida](images/27_candida.jpg) **Candida**, a laboratory somebody left in a hurry | ![A turret](images/33_torretta.jpg) The turrets stayed. Read their mood on their face, then take one home |
+| ![The Gorge](images/28_forra.jpg) Three kilometres of canyon, six sleds, and walls that come down while you race | ![The Mastino on a wall](images/29_mastino.jpg) The **Mastino** lands on four legs and goes for a walk |
+| ![The suit opens around you](images/32_tuta.jpg) One key, and the suit flies to you and takes you in | ![The Manta gets up](images/31_relitto.jpg) Every wreck is a real ship, lying where it fell. This one can fly again |
+
+**Want to see all of it in ten minutes?** In a world with cheats on, type `/skafander giro` and click.
+
+## Since 0.3
 
 | | |
 |---|---|
@@ -60,11 +71,14 @@ Once upon a time every world had a Beacon, and ships jumped from one light to th
 - **Zero Stop.** A service station in orbit above your own world. Eight pads, plasma pumps, a diner where the broth floats and a capsule hotel. Look up with a spyglass: it is there.
 - **Ruggine.** Red dunes, wrecks to pick through, dust storms you see coming from far away, and **Cardo**, a city hanging inside a canyon: market, workshops, and jobs for anyone with a ship.
 - **Brina.** Ice, caves that sing when you touch them, and an aurora you can fly through. Nobody remembers the way there: you will have to find it.
+- **Linfa.** The moon of a giant with rings. By day a turquoise forest; at night the moss keeps your footprints, flowers open as you pass and a light walks from tree to tree. An old radio telescope on Earth
+  knows the way there. Listen to it.
+- **The Gorge.** Sled racing in a canyon west of Cardo. Ask in town where they run.
 - **The Cardo Run.** At night, for anyone who asks at pad 3. Three laps, thirteen rings, three rivals who press the same keys you do.
 - **Company.** Pirates in real ships who chase, dodge and give up, and whose holds are full. A Consortium that would like you to pay a toll.
 - **A sky with people in it.** Couriers that stop at the pads and say hello, gangs that count before they shoot, and a shuttle line through the gorge.
-- **Your own way.** The story, just the jobs, or neither: they ask you once, and you can change your mind.
-- **A light to turn back on.** Seven chapters, told by the people you meet. A Beacon you relight stays lit, and jumps through its world cost half.
+- **Your own way.** Minecraft as always, with other worlds in the sky and nobody telling you where to go. A brand new story comes with the next version.
+- **A light to turn back on.** Bring a dark Beacon a crystal heart and a lens, and it stays lit: jumps through its world cost half.
 
 | | |
 |---|---|
@@ -78,7 +92,7 @@ everyone and everything aboard, docked ships included. Flying around stays free:
 ## Your first flight
 
 **In a new world, a ship is waiting for you.** Follow the column of light, open the door, sit down and hold `Space`: it lifts off with everything already connected. Hold `C` to put it down again.
-In Cardo you can buy eight more, or help yourself to one that is parked.
+In Cardo you can buy more, or help yourself to one that is parked.
 
 **To build your own**, five steps:
 
@@ -100,13 +114,16 @@ A book and an iron ingot make another.
 | `/skafander demo` | builds a finished ship in front of you. Add a name to choose which: `rondine`, `vespa`, `balena`, `mulo`, `libellula`, `manta`, `aguglia`, `dardo`, `petardo`, `scheggia`, `paguro`, `segugio` |
 | `/skafander prova vespa` | the same, already in the air |
 | `/skafander kit` | hands you the blocks to build your own |
-| `/skafander salto ruggine` | from the pilot's seat, jumps at once: `ruggine`, `brina` or `casa` |
+| `/skafander giro` | the grand tour: a list of everything new, to click in chat |
+| `/skafander salto ruggine` | from the pilot's seat, jumps at once: `ruggine`, `brina`, `linfa` or `casa` |
 | `/skafander sosta` | takes you to Zero Stop |
 | `/skafander portanavi` | takes you aboard the Granpavese |
+| `/skafander guglia` | takes you aboard the Spire |
 
 ![Seventeen ships, one by one](images/23_diciassette_navi.jpg)
 
-Twelve of these answer to `/skafander demo`, and nine are for sale in Cardo. The others belong to people you will meet up there.
+Most of these answer to `/skafander demo`, and so do the new ones: `cesoia`, `ghigliottina`, `balestra`, `fionda`, `colibri`, `stiletto`, `calabrone`, `mastino`, `leviatano`, and the sleds `lucertola`,
+`scarabeo`, `lisca`. Eighteen ships are for sale in Cardo. The others belong to people you will meet up there.
 
 ## Controls
 
@@ -118,7 +135,6 @@ Twelve of these answer to `/skafander demo`, and nine are for sale in Cardo. The
 | `Space` `C` | up, down. Held on the ground, `Space` takes off; held near the ground, `C` lands |
 | `F` | wings: open, shut |
 | `O` | canopy, doors and ramp |
-| `I` | the master switch: lights, screens, engines. In flight too, so mind the ground |
 | `Q` `E` | roll |
 | `Left Alt` held | look around while the ship keeps its course |
 | `F5`, then the wheel | fly from outside, closer or farther |
@@ -134,6 +150,7 @@ Twelve of these answer to `/skafander demo`, and nine are for sale in Cardo. The
 | `1` to `6` | dashboard buttons |
 | Arrow keys | rotary joints |
 | `X` | dock, undock |
+| `I` | master switch: lights and engines, on or off |
 | `M` | route chart |
 | `N` | radio: next station, and off after the last one |
 | `K` | show the list of keys |
@@ -142,6 +159,7 @@ Twelve of these answer to `/skafander demo`, and nine are for sale in Cardo. The
 | In the suit | |
 |---|---|
 | `H` | put the suit on, or fold it away |
+| `N` | step out and leave the suit standing there. Again, and it comes back to you |
 | `V` | visor |
 | `B` | wrist computer. `Ctrl` with the mouse wheel to scroll, `Ctrl` and click the wheel to choose: call one of your ships by name, open its doors, make it honk, or fly it from where you stand |
 | `B` held | call the ship you flew last, wherever you left it in this dimension |
@@ -160,8 +178,8 @@ Every key can be changed in Options, Controls.
 | **Pilot Seat** | Where you fly from. All cables end here |
 | **Thruster** | The big engine. The flame comes out of the nozzle, the ship goes the other way |
 | **Ion Thruster** | Small and precise, for turning, braking and sliding sideways |
-| **Antigravity Core** | Carries up to 150 tonnes. Too heavy? Add another |
-| **Gyroscope** | Keeps the ship level and turns it. Big ships want more than one |
+| **Antigravity Core** | Cancels the weight. One carries any ship, big or small |
+| **Gyroscope** | Keeps the ship level and turns it. One is enough: how quickly she turns depends on her length and her engines |
 | **Rotary Joint** | Everything beyond it swings. Leave one block of air around the arm |
 | **Docking Clamp** | Two of them, face to face, hold two ships together |
 | **Plasma Cannon** | Shoots where its barrel points. Two hits go through a hull plate |
@@ -169,6 +187,9 @@ Every key can be changed in Options, Controls.
 | **Sliding Hatch**, **Force Field Projector**, **Ship Horn**, **Hull Light** | Worked from the dashboard buttons. The force field is a curtain of light: you walk and fly through it |
 | **Ship Relay** | A dashboard button that sends redstone |
 | **Passenger Seat** | For everyone who is not flying |
+| **Battery**, **Solar Panel** | Power that finds its own way. Aboard, one battery is enough to raise a shield |
+| **Skid** | Four of them and no antigravity core make a sled |
+| **Turret** | Guards whoever places it, aboard a ship too |
 | **Navigation Console** | Knows the worlds, and takes the ship there |
 | **Plasma Tank**, **Plasma Port** | What a jump burns. The port fills every tank aboard |
 | **Hull set** | Plates, slopes, wedges, panels, slabs and stairs in white, dark, orange and hazard stripes, straight and sloped glass, frames, grilles, antennas, position lights |
@@ -185,7 +206,7 @@ suit, closed. Nothing loads and nothing teleports: it is the same world, and you
 | | Version | |
 |---|---|---|
 | Minecraft Java | 1.20.1 | |
-| [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html) | **47.4.0** recommended | Valkyrien Skies has trouble with some later builds |
+| [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html) | **47.2.0 or newer** | Tested on 47.2.0, 47.4.0 and 47.4.32 |
 | [Valkyrien Skies](https://www.curseforge.com/minecraft/mc-mods/valkyrien-skies) | 2.4.11 | required |
 | [Kotlin for Forge](https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge) | 4.11 | required |
 | [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib) | 4.8 | required |
@@ -194,25 +215,27 @@ On a server, everything goes on both sides: server and players.
 
 ## Questions
 
-**My ship will not lift.** Look at the display: if the load is red, add an Antigravity Core or take weight off.
+**My ship will not lift.** She needs an Antigravity Core and a Ship Core that is switched on. One antigravity core carries any ship.
 
 **It took the floor with it.** Natural ground stays behind, but planks and bricks touching the hull are part of the ship. The outline shows them before launch.
 
 **The joint says it is blocked.** The arm touches the hull somewhere. Leave one block of space around it.
 
-**It refuses to loop.** Stunts need speed for their size: a light ship, enough gyroscopes, open sky, and nobody standing on board.
+**It refuses to loop.** Stunts want open sky, nobody standing on board, and engines strong enough to pull her up: a freighter will not do it.
 
 **Can I turn a ship back into blocks?** Yes. Stop it level and close to the ground, then click the core twice: it settles onto the grid and becomes blocks
 again, chests and cables included. You can also build on it, or take it apart, where it floats.
 
-**How heavy is my ship?** Click the core while aboard: it tells you the mass, what the antigravity cores can carry and how many engines you have.
+**How heavy is my ship?** Click the core while aboard: it tells you the mass and how many engines you have. One antigravity core and one gyroscope are enough for any ship, big or small.
 
-**How big can it be?** 8,192 blocks by default. Server owners can change the limit, the engine power, the top speed, where space begins and
+**How big can it be?** 25,000 blocks by default. Server owners can change the limit, the engine power, the top speed, where space begins and
 whether weapons break blocks.
 
 **Does it work with shader packs?** Yes, through Oculus. BSL, Complementary Reimagined and Photon look right everywhere, in space too, and our blocks carry their own metal and relief
 maps: turn on *Advanced Materials* in BSL, *RP Support: labPBR* in Complementary, *Normal Mapping* and *Specular Mapping* in Photon. In Photon turn on
 *Dithered Translucency Fallback* as well, or helmet visors come out solid.
+
+**Does it work with Distant Horizons?** Yes, tried with 3.5.0. You see your whole country on the way up, and around a thousand blocks it becomes the planet below you.
 
 **Fabric? Other versions?** Not now.
 
@@ -243,7 +266,7 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 Skafander trasforma quello che costruisci in una nave con una fisica vera: ogni blocco ha la sua massa e ogni motore spinge da dove lo hai
 montato. In più c'è una tuta che si apre da uno zaino, vola con i suoi propulsori e sa chiamare la nave quando l'hai parcheggiata lontano.
 
-> **Versione 0.3, beta: Ali Rubate.** Un mondo nuovo comincia con una nave: segui la colonna di luce, siediti, tieni premuto `Spazio`. Qualche spigolo c'è ancora: fai una copia dei mondi a cui
+> **Versione 0.4, beta: La Foresta Accesa.** Un mondo nuovo comincia con una nave: segui la colonna di luce, siediti, tieni premuto `Spazio`. Qualche spigolo c'è ancora: fai una copia dei mondi a cui
 > tieni. Quelli iniziati con una versione precedente vanno avanti, e trovano i posti nuovi ad aspettarli.
 
 **Che cosa ha di diverso**
@@ -251,30 +274,34 @@ montato. In più c'è una tuta che si apre da uno zaino, vola con i suoi propuls
 - **La colleghi tu**: clic sul sedile, clic sul motore, e il motore capisce da come è orientato a quale tasto rispondere.
 - **Vola secondo il suo peso**: una nave leggera fa avvitamenti, giri della morte e vola rovesciata; una pesante si rifiuta.
 - **Ali che si muovono**: le navi piccole le aprono per virare e le chiudono per correre, alzano il tettuccio, abbassano la rampa.
-- **Chiudi la porta**: nello spazio si respira solo dentro a una nave stagna. Se perde un blocco l'aria scappa e si porta via tutto quello che non è legato. Nel buco ci metti un blocco qualsiasi.
-- **La tua nave ha una testa sua**: dal polso le dici di seguirti o di difenderti, e se stai male cala la rampa accanto a te e ti porta via.
 - **C'è un sopra**: continua a salire e il cielo diventa nero, il peso svanisce e sotto resta il tuo mondo, con i suoi mari veri. Nessun caricamento.
 - **Ci cammini dentro**: metti il pilota automatico, alzati e guarda fuori mentre la nave vira.
 - **Le navi portano altre navi**: gli agganci tengono una nave piccola nell'hangar di una grande, e viaggiano insieme.
 - **Armi e pulsanti**: cannoni al plasma, razzi che inseguono, sei pulsanti per luci, portelli, campi di forza e pietrarossa.
+- **La tuta arriva quando la chiami**: lasciala in piedi dove vuoi, allontanati, premi `H` una volta. Arriva volando, e ti si sta già chiudendo addosso, piastra dopo piastra, prima di essersi fermata. Anche nello spazio, e anche mentre cadi.
+- **La corrente si attacca da sola**: posa un pannello vicino a una batteria e il cavo parte per conto suo. Più batterie affiancate diventano una sola.
+- **Navi che camminano**: il Mastino atterra su quattro zampe e va in giro, anche sui muri e a testa in giù.
 - **Si spiega da sola**: tieni `W` su un oggetto di Skafander nell'inventario e parte una lezione animata.
 
 **Dove ti porta**
 - **Sosta Zero**: una stazione di servizio in orbita sopra al tuo mondo. Otto piazzole, pompe di plasma, una trattoria in cui il brodo galleggia, un albergo a capsule. Con un cannocchiale la vedi da terra.
 - **Ruggine**: dune rosse, relitti da frugare, tempeste di polvere che vedi arrivare da lontano, e **Cardo**, una città appesa dentro a un canyon, con mercato, officine e lavoro per chi ha una nave.
 - **Brina**: ghiaccio, grotte che cantano quando le tocchi e un'aurora in cui si vola dentro. La strada per arrivarci non la ricorda nessuno: va ritrovata.
+- **Linfa**: la luna di un gigante con gli anelli. Di giorno è una foresta turchese; di notte il muschio tiene le tue impronte, i fiori si aprono quando passi e una luce cammina da un albero all'altro. La strada la
+  sa un vecchio radiotelescopio, sulla Terra. Ascoltalo.
+- **La Forra**: tre chilometri di canyon, sei slitte, e le pareti che vengono giù mentre corri.
 - **Il Giro del Cardo**: di notte, per chi chiede alla piazzola 3. Tre giri, tredici anelli, tre avversari con gli stessi tuoi tasti.
 - **La Granpavese**: una portanavi in orbita sopra a Ruggine. L'hangar la attraversa, e i portoni sono scudi di luce: ci entri volando e dentro respiri.
 - **Un cielo con dentro qualcuno**: corrieri che si fermano alle piazzole e salutano, bande che contano prima di sparare, e la navetta di linea nella gola di Cardo, su cui si sale davvero.
-- **La tua strada**: la storia, solo gli incarichi, o niente. Te lo chiedono una volta, e puoi cambiare idea.
+- **La tua strada**: Minecraft com'è sempre stato, con altri mondi in cielo e nessuno che ti dice dove andare. Una storia tutta nuova arriva con la prossima versione.
 - **Compagnia**: pirati su navi vere, che inseguono, schivano, si arrendono e hanno le stive piene. E un Consorzio che vorrebbe un pedaggio.
-- **Una luce da riaccendere**: sette capitoli, raccontati da chi incontri. Un Faro riacceso resta acceso, e i salti da e per il suo mondo costano la metà.
+- **Una luce da riaccendere**: porta a un Faro spento un cuore di cristallo e una lente, e resta acceso: i salti da e per il suo mondo costano la metà.
 
 **Per cambiare mondo** servono una console di rotta e un serbatoio di plasma, pieno, sulla nave. Si sale oltre quota 1500, si preme `M` e si sceglie. La nave arriva con tutto e tutti a bordo; volare
 resta gratis, il plasma serve solo per saltare.
 
-**Per cominciare**, in un mondo nuovo, segui la colonna di luce: c'è una nave che ti aspetta. Apri la porta, siediti e tieni premuto `Spazio`; per posarti tieni `C`. A Cardo ne compri altre otto, o ti
-servi da solo tra quelle parcheggiate.
+**Per cominciare**, in un mondo nuovo, segui la colonna di luce: c'è una nave che ti aspetta. Apri la porta, siediti e tieni premuto `Spazio`; per posarti tieni `C`. A Cardo ne compri altre, o ti
+servi da solo tra quelle parcheggiate. Quelle grandi crescono in cielo, sopra ai tetti: la più grande è lunga centodiciotto blocchi, e la guida uno solo.
 
 **Per costruirne una tua**
 1. **Costruisci** con i blocchi che vuoi, più un nucleo di bordo, un sedile di pilotaggio, qualche propulsore, un nucleo antigravità e un giroscopio.
@@ -283,13 +310,15 @@ servi da solo tra quelle parcheggiate.
 4. **Decolla**: un altro clic sul nucleo.
 5. **Vola**: clic destro sul sedile. `W` per andare, `Spazio` per salire.
 
-Hai fretta? Con i trucchi attivi, `/skafander demo` costruisce una nave già finita (scegli tra dodici: `rondine`, `vespa`, `balena`, `mulo`, `libellula`, `manta`, `aguglia`, `dardo`, `petardo`, `scheggia`, `paguro`, `segugio`), `/skafander prova vespa` la mette
+**Vuoi vedere tutto in dieci minuti?** Con i trucchi attivi scrivi `/skafander giro`: in chat compare l'elenco delle novità, e basta cliccare.
+
+Hai fretta? `/skafander demo` costruisce una nave già finita (scegli tra dodici: `rondine`, `vespa`, `balena`, `mulo`, `libellula`, `manta`, `aguglia`, `dardo`, `petardo`, `scheggia`, `paguro`, `segugio`), `/skafander prova vespa` la mette
 già in volo, `/skafander kit` ti dà i blocchi, `/skafander sosta` ti porta a Sosta Zero, `/skafander portanavi` sulla Granpavese e, dal sedile, `/skafander salto ruggine` salta subito. Tutte le lezioni sono anche nel **manuale di bordo**, che ricevi al primo ingresso.
 
 Per rimetterla a terra: fermala dritta e bassa, due clic sul nucleo e torna a essere blocchi, casse e cavi compresi.
 
 **Ai comandi:** la nave va dove punta il mirino, in tutte le direzioni: guarda dritto in su, premi `W` e sale come un razzo. `W` `S` avanti e freno (poi indietro piano), `A` `D` di lato, `Spazio` `C` su e giù
-(tenuti premuti vicino a terra, decollo e atterraggio), `Alt sinistro` tenuto per guardarti attorno mentre la nave tiene la rotta, `F5` da fuori (la rotella avvicina e allontana), `Q` `E` rollio, `F` ali, `O` porte e tettuccio, `I` interruttore generale, `Ctrl sinistro` con `W` turbo e,
+(tenuti premuti vicino a terra, decollo e atterraggio), `Alt sinistro` tenuto per guardarti attorno mentre la nave tiene la rotta, `F5` da fuori (la rotella avvicina e allontana), `Q` `E` rollio, `F` ali, `O` porte e tettuccio, `Ctrl sinistro` con `W` turbo e,
 tenuto tre secondi nello spazio, corsa tra i pianeti, due tocchi di `Q`, `E`, `W` o `S` per le figure, `G` acrobazia (la nave resta come la metti, anche a testa in giù), `P` pilota automatico (con una bussola in
 mano va dove punta l'ago), `R` per guidare solo con i tasti, clic sinistro cannoni, clic destro razzi, da `1` a `6` i pulsanti della plancia, frecce per i giunti, `X` aggancio, `M` carta delle rotte, `N` radio
 (la stazione dopo, e dopo l'ultima si spegne), `K` elenco dei tasti, `Maiusc` per alzarsi.
@@ -297,7 +326,7 @@ mano va dove punta l'ago), `R` per guidare solo con i tasti, clic sinistro canno
 
 **Nello spazio:** aria e peso sono pieni fino a quota 350 e finiscono a 650. A bordo si respira e si sta in piedi; fuori serve la tuta chiusa.
 
-**Serve:** Minecraft Java 1.20.1, Forge 47.4.0 (consigliata), Valkyrien Skies 2.4.11, Kotlin for Forge 4.11 e GeckoLib 4.8, sul server e per ogni giocatore.
+**Serve:** Minecraft Java 1.20.1, Forge dalla 47.2.0 in su, Valkyrien Skies 2.4.11, Kotlin for Forge 4.11 e GeckoLib 4.8, sul server e per ogni giocatore.
 
 **Qualcosa non va?** Apri una [segnalazione](../../issues) con i passi per rifarlo, le versioni e il file `logs/latest.log`.
 
