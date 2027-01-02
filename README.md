@@ -7,7 +7,7 @@ Minecraft Java 1.20.1 · Forge · <a href="#in-italiano">in italiano</a></p>
 
 <p align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/skafander"><b>Download it on CurseForge</b></a></p>
 
-IL-FILMATO-SI-CARICA-ALLA-PUBBLICAZIONE
+https://github.com/user-attachments/assets/80f3eb0e-fd00-4a85-a0b2-87f081589d08
 
 <p align="center"><sub>«This is Minecraft», filmed in the game. The giant words are only there for the video: the ship, the space and the glowing moon are not. <a href="https://www.youtube.com/watch?v=uaJn8RUpcvY">On YouTube</a>, <a href="https://github.com/ilfigh3tto/Skafander/releases/download/v0.4.0/skafander-this-is-minecraft.mp4">in Full HD</a>.</sub></p>
 
